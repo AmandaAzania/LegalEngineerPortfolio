@@ -1318,3 +1318,11 @@ footer {
     }
 
 }
+
+/* Portfolio expansion */
+.project-category {font-family: var(--serif); font-size: clamp(1.5rem, 3vw, 2.2rem); font-weight: 500; margin: 42px 0 22px;}
+.project-1 {background: #e2e7dc;}
+.project-2 {background: #e5dfee;}
+.project-3 {background: #efdee1;}
+.new-project h3 {overflow-wrap: anywhere;}
+.new-project .project-actions:empty {display:none;}
